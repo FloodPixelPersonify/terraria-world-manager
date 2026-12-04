@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://floodpixelpersonify.github.io/terraria-world-manager/sitemap.xml
