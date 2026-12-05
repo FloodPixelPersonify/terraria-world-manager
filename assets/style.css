@@ -9,8 +9,8 @@
   --accent2:#fbbf24;
   --line:#242e2a;
   --line-strong:#444f4a;
-  --radius:2px;
-  --display:'Archivo','Segoe UI',sans-serif;
+  --radius:10px;
+  --display:'Outfit','Segoe UI',sans-serif;
   --body:'Inter','Segoe UI',sans-serif;
 }
 *,*::before,*::after{box-sizing:border-box}
